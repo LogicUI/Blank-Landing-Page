@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock # (if you use npm, ignore yarn lock; if you use yarn, commit yarn.lock and ignore package-lock.json)
+pnpm-lock.yaml
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Env
+.env
+.env.*
+node_modules/
